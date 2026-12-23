@@ -1,0 +1,7 @@
+<linker>
+  <assembly fullname="Mediapipe.Unity" preserve="all"/>
+  <assembly fullname="Mediapipe.Tasks" preserve="all"/>
+  <assembly fullname="Google.Protobuf" preserve="all"/>
+  <namespace fullname="Mediapipe" preserve="all"/>
+  <namespace fullname="Mediapipe.Tasks" preserve="all"/>
+</linker>
